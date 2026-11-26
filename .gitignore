@@ -1,0 +1,21 @@
+node_modules/
+.env
+.env.local
+
+# Hardhat
+blockchain/artifacts/
+blockchain/cache/
+blockchain/typechain-types/
+blockchain/coverage/
+blockchain/coverage.json
+blockchain/deployments/localhost.json
+blockchain/deployments/hardhat.json
+
+# Vidéo brute (trop lourde) : seule la version compressée est livrée
+docs/video/demo_original.mp4
+
+# Vite
+frontend/dist/
+
+.DS_Store
+Thumbs.db

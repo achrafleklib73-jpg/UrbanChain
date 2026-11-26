@@ -1,0 +1,16 @@
+issueId,issueType,location,description,reportDate,priority,reportedBy,assignedTo,status
+CITY-2026-001,StreetLight,Avenue Mohammed V,Streetlight not working,2026-11-19,High,Citizen01,UrbanTeam01,Reported
+CITY-2026-002,Pothole,Boulevard Hassan II,Deep pothole near the roundabout,2026-11-18,Critical,Citizen02,RoadTeam01,Assigned
+CITY-2026-003,Waste,Place des Nations Unies,Overflowing waste containers,2026-11-17,Medium,Citizen03,,Reported
+CITY-2026-004,WaterLeak,Rue de Fès,Water leak on the sidewalk,2026-11-16,High,Citizen04,WaterTeam01,InProgress
+CITY-2026-005,Traffic,Carrefour Zerktouni,Traffic light stuck on red,2026-11-15,Critical,Citizen05,UrbanTeam02,InProgress
+CITY-2026-006,GreenSpace,Parc de la Ligue Arabe,Fallen tree branch on footpath,2026-11-14,Medium,Citizen06,GreenTeam01,Resolved
+CITY-2026-007,Vandalism,Arrêt de bus Anfa,Broken bus shelter glass,2026-11-13,Low,Citizen07,,Reported
+CITY-2026-008,StreetLight,Rue Ibn Battouta,Flickering street lamp,2026-11-12,Low,Citizen08,UrbanTeam01,Closed
+CITY-2026-009,Pothole,Avenue des FAR,Cracked asphalt lane 2,2026-11-11,Medium,Citizen09,,Reported
+CITY-2026-010,Waste,Marché central,Illegal dumping behind the market,2026-11-10,High,Citizen10,CleanTeam01,Assigned
+CITY-2026-011,WaterLeak,Boulevard d'Anfa,Broken fire hydrant,2026-11-09,Critical,Citizen11,,Reported
+CITY-2026-012,Traffic,Rond-point Maârif,Missing stop sign,2026-11-08,High,Citizen12,RoadTeam02,Resolved
+CITY-2026-013,GreenSpace,Jardin Murdoch,Broken irrigation sprinkler,2026-11-07,Low,Citizen13,,Reported
+CITY-2026-014,StreetLight,Corniche Ain Diab,Three lamps off in a row,2026-11-06,High,Citizen14,,Reported
+CITY-2026-015,Other,Rue Allal Ben Abdallah,Damaged public bench,2026-11-05,Low,Citizen15,,Reported
